@@ -45,3 +45,18 @@ Test: Trigger CI/CD pipeline
    ```bash
    git clone https://github.com/Laiba-J/1Activity.git
    ```
+# 🧩 1Activity Project Ci/cd pipeline   
+
+This project was collaboratively developed by **Leena**, **Laiba**, and **Iman** — working together to build and automate deployment through Docker and GitHub Actions.  
+
+---
+
+## ⚙️ CI/CD Pipeline Description  
+This repository uses **GitHub Actions** to build and deploy a Docker image automatically to **Docker Hub**.  
+Whenever code is pushed to the **main branch**, GitHub Actions:  
+1. Builds a Docker image.  
+2. Pushes the image to Docker Hub automatically.  
+
+
+
+
