@@ -36,6 +36,8 @@ After that, we added the following improvements:
 - Uploading with dockerfile 
 - made reporositiry 
 - made docker image 
+
+Test: Trigger CI/CD pipeline
 ---
 ## 🚀 How to Run
 
